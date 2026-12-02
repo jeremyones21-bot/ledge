@@ -10,6 +10,10 @@ NO_INSTALL=1 ./build.sh # build only, into build/Ledge.app
 
 Needs macOS 14+ and the Xcode command-line tools. No Xcode project: `build.sh` compiles `Sources/` with swiftc for arm64 and x86_64, draws the icon with `icongen.swift`, and signs with the first Apple Development identity it finds.
 
+## Download
+
+Download [Ledge-1.0.dmg](https://github.com/jeremyones21-bot/ledge/releases/latest/download/Ledge-1.0.dmg), open it, and drag the app to Applications. It is signed with a Developer ID and notarized by Apple.
+
 ## How it works
 
 - **Activation** (`DragMonitor.swift`): global mouse monitors (no Accessibility permission needed) watch for a left-button drag. A drag is told apart from moving a window by the drag pasteboard's change count moving after mouse-down. Shaking counts horizontal direction changes over a distance and time window set by the sensitivity. While a drag is on, a panel over the notch takes drops.
